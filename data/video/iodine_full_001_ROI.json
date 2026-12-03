@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "run_id": "iodine_full_001",
+  "capture": "highbot-figure-capture\\20261021T071542_961738Z_fa0fb9b3",
+  "video": "iodine_full_001_ROI.mp4",
+  "unique_source_frames": 12648,
+  "source_span_s": 1107.173628843,
+  "output_frames": 12649,
+  "final_repeated_hold_s": 0.1,
+  "timeline": "Original source timestamps, relative to first raw capture; rounded to microseconds. No accelerated waiting periods or interpolated masks.",
+  "all_source_frames_retained": true,
+  "all_endpoint_frames_retained": true,
+  "endpoints": [
+    {
+      "bottle_number": 3,
+      "record_index": 1579,
+      "replay_time_s": 139.074252,
+      "event_sequence": 1
+    },
+    {
+      "bottle_number": 4,
+      "record_index": 3227,
+      "replay_time_s": 286.510156,
+      "event_sequence": 2
+    },
+    {
+      "bottle_number": 4,
+      "record_index": 4742,
+      "replay_time_s": 418.099436,
+      "event_sequence": 3
+    },
+    {
+      "bottle_number": 4,
+      "record_index": 6228,
+      "replay_time_s": 546.117853,
+      "event_sequence": 4
+    },
+    {
+      "bottle_number": 2,
+      "record_index": 8057,
+      "replay_time_s": 707.800727,
+      "event_sequence": 5
+    },
+    {
+      "bottle_number": 1,
+      "record_index": 9725,
+      "replay_time_s": 856.842818,
+      "event_sequence": 6
+    },
+    {
+      "bottle_number": 1,
+      "record_index": 11213,
+      "replay_time_s": 984.319241,
+      "event_sequence": 7
+    }
+  ],
+  "verification": {
+    "decoded_frames": 12649,
+    "dimensions": [
+      864,
+      800
+    ],
+    "max_output_timestamp_error_us": 2.384185791015625e-07,
+    "container_duration_s": 1107.27,
+    "sha256": "75bd09771d6e47daaa48edaa56188f4eed60bf26206ff01992d98c64f4138b56"
+  },
+  "layout": "R original ROI; M colour candidates; K retained grid; U=M AND K. 2x nearest-neighbour enlargement.",
+  "source_png_hashes_checked": 50592,
+  "conditions": "data/run_conditions.json",
+  "limitations": [
+    "Offline derivative of actual saved PNGs, not a separately acquired video.",
+    "H264 replay is for viewing; original PNGs remain pixel-exact.",
+    "Times are raw capture source times, not calibrated exposure, motor or final-drop times.",
+    "The missing final ten-second ROI tail cannot be reconstructed."
+  ],
+  "raw_data_modified": false,
+  "actuator_commands_sent": false
+}

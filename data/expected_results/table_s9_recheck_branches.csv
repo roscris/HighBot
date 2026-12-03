@@ -1,0 +1,8 @@
+﻿event,bottle,round,first_live_record,decision_record,last_live_record,decision_f,decision_q,decision_C,pre_baseline_median_f,branch,observed_next_state,result
+1,3,1,2964,2966,2967,0.7196475046801516,0.75,True,,standard_absolute,POSITION_SAMPLE,Complete
+2,4,1,4639,4641,4643,0.0,0.0,False,0.0,low_color_redose_after_baseline_lock,TITRATING,Re-dose
+3,4,2,6165,6167,6168,0.04050043377014748,0.02857142857142857,False,0.04050043377014748,low_color_redose_after_baseline_lock,TITRATING,Re-dose
+4,4,3,7655,7657,7658,0.42724076526186017,0.4444444444444444,False,0.4265102050134697,high_background_baseline,MOVE_TO_END,Complete
+5,2,1,9456,9458,9460,0.6083283868316515,0.6388888888888888,True,,standard_absolute,POSITION_SAMPLE,Complete
+6,1,1,11155,11157,11158,0.3067439842929547,0.3055555555555556,False,0.3067439842929547,low_color_redose_after_baseline_lock,TITRATING,Re-dose
+7,1,2,12633,12635,12636,0.5924387014291584,0.6388888888888888,True,,standard_absolute,MOVE_TO_END,Complete

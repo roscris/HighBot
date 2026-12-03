@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>ivts_core</name>
+  <version>0.1.0</version>
+  <description>HighBot vision-guided closed-loop control and programmable reagent dispensing</description>
+  <maintainer email="hduan@mpu.edu.mo">Hongliang Duan</maintainer>
+  <maintainer email="p2522943@mpu.edu.mo">Jianbo Sun</maintainer>
+  <license>MIT</license>
+  <url type="repository">https://github.com/roscris/HighBot</url>
+  <author email="p2522943@mpu.edu.mo">Jianbo Sun</author>
+  <author email="wintown131@163.com">Wentong Wang</author>
+  <author email="zhangchengyun0201@foxmail.com">Chengyun Zhang</author>
+  <author email="p2523660@mpu.edu.mo">Kangnan Cao</author>
+  <author email="p2600182@mpu.edu.mo">Jinlin Wang</author>
+  <author email="p2512100@mpu.edu.mo">Jisong Mo</author>
+  <author email="p2600195@mpu.edu.mo">Manjun Zhang</author>
+  <author email="p2423832@mpu.edu.mo">Yaling Wu</author>
+  <author email="hduan@mpu.edu.mo">Hongliang Duan</author>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>rosbridge_server</exec_depend>
+  <exec_depend>web_video_server</exec_depend>
+  <test_depend>python3-pytest</exec_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

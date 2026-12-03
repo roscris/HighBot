@@ -1,0 +1,80 @@
+{
+  "run_id": "iodine_full_001",
+  "ros_distribution": "humble",
+  "temperature_C": 20,
+  "titrant": {
+    "compound": "I2",
+    "concentration_mol_L": 0.1,
+    "solvent": "acetonitrile",
+    "prepared_mass_mg": 126.9,
+    "prepared_final_volume_ml": 5
+  },
+  "titration_duty_percent": 19,
+  "pwm_frequency_hz": 100,
+  "post_wait_s": 120,
+  "starting_peptide_mg_per_bottle": 5,
+  "starting_water_ml_per_bottle": 5,
+  "sample_mapping": {
+    "1": {
+      "sample": "Sample 1",
+      "source_id": "K24HD/HT-1"
+    },
+    "2": {
+      "sample": "Sample 2",
+      "source_id": "K4HD"
+    },
+    "3": {
+      "sample": "Sample 3",
+      "source_id": "K5HD"
+    },
+    "4": {
+      "sample": "Sample 4",
+      "source_id": "K6HD"
+    }
+  },
+  "stirring": {
+    "enabled": true,
+    "setting_fraction": 0.5,
+    "measured_rpm": null
+  },
+  "flow_calibration": "0.1 mol/L iodine solution in acetonitrile; triplicate timed volumetric collections",
+  "dose_method": "mean calibrated volumetric flow rate multiplied by observed pump-on duration",
+  "bottles": [
+    {
+      "bottle_number": 1,
+      "sample_id": "K24HD/HT-1",
+      "operator_identifiers": [
+        "K24HD/HT-1"
+      ],
+      "starting_mass_mg": 5,
+      "starting_water_ml": 5
+    },
+    {
+      "bottle_number": 2,
+      "sample_id": "K4HD",
+      "operator_identifiers": [
+        "K4HD"
+      ],
+      "starting_mass_mg": 5,
+      "starting_water_ml": 5
+    },
+    {
+      "bottle_number": 3,
+      "sample_id": "K5HD",
+      "operator_identifiers": [
+        "K5HD"
+      ],
+      "starting_mass_mg": 5,
+      "starting_water_ml": 5
+    },
+    {
+      "bottle_number": 4,
+      "sample_id": "K6HD",
+      "operator_identifiers": [
+        "K6HD"
+      ],
+      "starting_mass_mg": 5,
+      "starting_water_ml": 5
+    }
+  ]
+}

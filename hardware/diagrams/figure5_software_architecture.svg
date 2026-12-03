@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="177.8mm" height="89.921839080460mm" viewBox="0 0 1740 880" version="1.1" role="img" aria-labelledby="svg-title svg-desc">
+  <defs id="highbot-gradient-definitions">
+    <linearGradient id="highbot-shared-panel-gradient" x1="0" y1="25" x2="0" y2="845" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E2F4FD"/>
+      <stop offset="0.58" stop-color="#E7D8F7"/>
+      <stop offset="1" stop-color="#D1DCF0"/>
+      <stop offset="1" stop-color="#E0E8F5"/>
+    </linearGradient>
+  </defs>
+  <title id="svgid1">HighBot software architecture and principal information flows</title>
+  <desc id="svgid2">Seven software nodes and four external objects with selected principal information flows. The external miniature liquid pump is left of Pump driver, and the external linear stage is right of Stage driver. Each driver commands its device through a single horizontal dashed arrow. All 16 connections are straight. Blue emphasizes the visual-analysis, FSM-decision and pump-control path; it is not a message-type code. Pump driver status is software state, not measured flow or motor speed. Stage state includes an open-loop position estimate, not encoder measurement. Solid boxes represent software; dashed boxes represent external objects. Not a complete runtime ROS graph. The visible pump wording follows the user request; the hardware canonical identity is unchanged. No overall title, panel letter, topic labels or legend is added.</desc>
+  <g id="svgid3" inkscape:groupmode="layer" inkscape:label="Background">
+    <rect x="0" y="0" width="1740.0" height="880" fill="#FFFFFF"/>
+  </g>
+  <g id="svgid5" inkscape:groupmode="layer" inkscape:label="Straight information-flow connections">
+    <g id="svgid6" data-from="usb" data-to="camera" data-flow="data" data-external="true" data-highlight="supporting">
+      <line id="svgid7" x1="230" y1="90.300000" x2="230" y2="119.250000" stroke="#65717E" stroke-width="2.8" stroke-linecap="butt" stroke-dasharray="9 7"/>
+      <line id="svgid8" x1="230" y1="109.250000" x2="230" y2="119.250000" stroke="#65717E" stroke-width="2.8" data-terminal-of="usb_to_camera"/>
+    </g>
+    <g id="svgid9" data-from="camera" data-to="video" data-flow="data" data-external="false" data-highlight="supporting">
+      <line id="svgid10" x1="396.35" y1="190.000000" x2="694.250000" y2="190.000000" stroke="#65717E" stroke-width="2.8" stroke-linecap="butt"/>
+    </g>
+    <g id="svgid11" data-from="video" data-to="browser" data-flow="data" data-external="true" data-highlight="supporting">
+      <line id="svgid12" x1="1046.350000" y1="190.000000" x2="1319.300000" y2="190.000000" stroke="#65717E" stroke-width="2.8" stroke-linecap="butt" stroke-dasharray="9 7"/>
+      <line id="svgid13" x1="1309.300000" y1="190.000000" x2="1319.300000" y2="190.000000" stroke="#65717E" stroke-width="2.8" data-terminal-of="video_to_browser"/>
+    </g>
+    <g id="svgid14" data-from="camera" data-to="image" data-flow="data" data-external="false" data-highlight="primary">
+      <line id="svgid15" x1="230" y1="241.350000" x2="230" y2="419.250000" stroke="#2F5D8A" stroke-width="2.8" stroke-linecap="butt"/>
+    </g>
+    <g id="svgid16" data-from="image" data-to="coord" data-flow="data" data-external="false" data-highlight="primary">
+      <line id="svgid17" x1="421.35" y1="468.000000" x2="624.250000" y2="468.000000" stroke="#2F5D8A" stroke-width="2.8" stroke-linecap="butt"/>
+    </g>
+    <g id="svgid18" data-from="coord" data-to="image" data-flow="state" data-external="false" data-highlight="supporting">
+      <line id="svgid19" x1="643.650000" y1="516.000000" x2="440.75" y2="516.000000" stroke="#65717E" stroke-width="2.8" stroke-linecap="butt"/>
+    </g>
+    <g id="svgid20" data-from="bridge" data-to="coord" data-flow="command" data-external="false" data-highlight="supporting">
+      <line id="svgid21" x1="1298.650000" y1="468.000000" x2="1135.750000" y2="468.000000" stroke="#65717E" stroke-width="2.8" stroke-linecap="butt"/>
+    </g>
+    <g id="svgid22" data-from="coord" data-to="bridge" data-flow="state" data-external="false" data-highlight="supporting">
+      <line id="svgid23" x1="1116.350000" y1="516.000000" x2="1279.250000" y2="516.000000" stroke="#65717E" stroke-width="2.8" stroke-linecap="butt"/>
+    </g>
+    <g id="svgid24" data-from="browser" data-to="bridge" data-flow="command" data-external="true" data-highlight="supporting">
+      <line id="svgid25" x1="1425.000000" y1="223.300000" x2="1425.000000" y2="419.250000" stroke="#65717E" stroke-width="2.8" stroke-linecap="butt" stroke-dasharray="9 7"/>
+      <line id="svgid26" x1="1425.000000" y1="409.250000" x2="1425.000000" y2="419.250000" stroke="#65717E" stroke-width="2.8" data-terminal-of="browser_to_bridge"/>
+    </g>
+    <g id="svgid27" data-from="bridge" data-to="browser" data-flow="state" data-external="true" data-highlight="supporting">
+      <line id="svgid28" x1="1505.000000" y1="438.650000" x2="1505.000000" y2="242.700000" stroke="#65717E" stroke-width="2.8" stroke-linecap="butt" stroke-dasharray="9 7"/>
+      <line id="svgid29" x1="1505.000000" y1="252.700000" x2="1505.000000" y2="242.700000" stroke="#65717E" stroke-width="2.8" data-terminal-of="bridge_to_browser"/>
+    </g>
+    <g id="svgid30" data-from="coord" data-to="pump_driver" data-flow="command" data-external="false" data-highlight="primary">
+      <line id="svgid31" x1="680.000000" y1="551.350000" x2="680.000000" y2="724.250000" stroke="#2F5D8A" stroke-width="2.8" stroke-linecap="butt"/>
+    </g>
+    <g id="svgid32" data-from="pump_driver" data-to="coord" data-flow="state" data-external="false" data-highlight="supporting">
+      <line id="svgid33" x1="770.000000" y1="743.650000" x2="770.000000" y2="570.750000" stroke="#65717E" stroke-width="2.8" stroke-linecap="butt"/>
+    </g>
+    <g id="svgid34" data-from="coord" data-to="stage_driver" data-flow="command" data-external="false" data-highlight="supporting">
+      <line id="svgid35" x1="1080.000000" y1="551.350000" x2="1080.000000" y2="724.250000" stroke="#65717E" stroke-width="2.8" stroke-linecap="butt"/>
+    </g>
+    <g id="svgid36" data-from="stage_driver" data-to="coord" data-flow="state" data-external="false" data-highlight="supporting">
+      <line id="svgid37" x1="990.000000" y1="743.650000" x2="990.000000" y2="570.750000" stroke="#65717E" stroke-width="2.8" stroke-linecap="butt"/>
+    </g>
+    <g id="svgid38" data-from="pump_driver" data-to="pump" data-flow="command" data-external="true" data-highlight="primary">
+      <line id="svgid39" x1="458.65" y1="795" x2="380.7" y2="795" stroke="#2F5D8A" stroke-width="2.8" stroke-linecap="butt" stroke-dasharray="9 7"/>
+      <line id="svgid40" x1="390.7" y1="795" x2="380.7" y2="795" stroke="#2F5D8A" stroke-width="2.8" data-terminal-of="pump_to_device"/>
+    </g>
+    <g id="svgid41" data-from="stage_driver" data-to="stage" data-flow="command" data-external="true" data-highlight="supporting">
+      <line id="svgid42" x1="1301.35" y1="795" x2="1379.3" y2="795" stroke="#65717E" stroke-width="2.8" stroke-linecap="butt" stroke-dasharray="9 7"/>
+      <line id="svgid43" x1="1369.3" y1="795" x2="1379.3" y2="795" stroke="#65717E" stroke-width="2.8" data-terminal-of="stage_to_device"/>
+    </g>
+  </g>
+  <g id="svgid44" inkscape:groupmode="layer" inkscape:label="Seven software nodes and four external objects">
+    <g id="svgid45" data-kind="node" data-canonical="camera_node">
+      <rect id="svgid46" x="65" y="140" width="330" height="100" rx="6" fill="url(#highbot-shared-panel-gradient)" stroke="#65717E" stroke-width="2.7"/>
+    </g>
+    <g id="svgid47" data-kind="node" data-canonical="web_video_server">
+      <rect id="svgid48" x="715" y="140" width="330" height="100" rx="6" fill="url(#highbot-shared-panel-gradient)" stroke="#65717E" stroke-width="2.7"/>
+    </g>
+    <g id="svgid49" data-kind="node" data-canonical="image_processor">
+      <rect id="svgid50" x="40" y="440" width="380" height="100" rx="6" fill="url(#highbot-shared-panel-gradient)" stroke="#65717E" stroke-width="2.7"/>
+    </g>
+    <g id="svgid51" data-kind="node" data-canonical="coordinator">
+      <rect id="svgid52" x="645" y="430" width="470" height="120" rx="6" fill="url(#highbot-shared-panel-gradient)" stroke="#2F5D8A" stroke-width="2.7"/>
+    </g>
+    <g id="svgid53" data-kind="node" data-canonical="rosbridge_websocket">
+      <rect id="svgid54" x="1300" y="440" width="330" height="100" rx="6" fill="url(#highbot-shared-panel-gradient)" stroke="#65717E" stroke-width="2.7"/>
+    </g>
+    <g id="svgid55" data-kind="node" data-canonical="pump_driver">
+      <rect id="svgid56" x="460" y="745" width="340" height="100" rx="6" fill="url(#highbot-shared-panel-gradient)" stroke="#65717E" stroke-width="2.7"/>
+    </g>
+    <g id="svgid57" data-kind="node" data-canonical="conveyor_driver">
+      <rect id="svgid58" x="960" y="745" width="340" height="100" rx="6" fill="url(#highbot-shared-panel-gradient)" stroke="#65717E" stroke-width="2.7"/>
+    </g>
+    <g id="svgid59" data-kind="external" data-canonical="USB camera">
+      <rect id="svgid60" x="110" y="25" width="240" height="64" rx="6" fill="url(#highbot-shared-panel-gradient)" stroke="#65717E" stroke-width="2.6" stroke-dasharray="9 7"/>
+    </g>
+    <g id="svgid61" data-kind="external" data-canonical="Browser">
+      <rect id="svgid62" x="1340" y="158" width="250" height="64" rx="6" fill="url(#highbot-shared-panel-gradient)" stroke="#65717E" stroke-width="2.6" stroke-dasharray="9 7"/>
+    </g>
+    <g id="svgid63" data-kind="external" data-canonical="Peristaltic pump" data-display-name="Miniature liquid pump">
+      <rect id="svgid64" x="60" y="763" width="300" height="64" rx="6" fill="url(#highbot-shared-panel-gradient)" stroke="#65717E" stroke-width="2.6" stroke-dasharray="9 7"/>
+    </g>
+    <g id="svgid65" data-kind="external" data-canonical="Linear stage">
+      <rect id="svgid66" x="1400" y="763" width="300" height="64" rx="6" fill="url(#highbot-shared-panel-gradient)" stroke="#65717E" stroke-width="2.6" stroke-dasharray="9 7"/>
+    </g>
+  </g>
+  <g id="svgid67" inkscape:groupmode="layer" inkscape:label="Complete vector arrowheads">
+    <polygon id="svgid68" points="230.000000,133.650000 224.000000,117.650000 236.000000,117.650000" fill="#65717E" data-edge="usb_to_camera"/>
+    <polygon id="svgid69" points="708.650000,190.000000 692.650000,196.000000 692.650000,184.000000" fill="#65717E" data-edge="camera_to_video"/>
+    <polygon id="svgid70" points="1333.700000,190.000000 1317.700000,196.000000 1317.700000,184.000000" fill="#65717E" data-edge="video_to_browser"/>
+    <polygon id="svgid71" points="230.000000,433.650000 224.000000,417.650000 236.000000,417.650000" fill="#2F5D8A" data-edge="camera_to_image"/>
+    <polygon id="svgid72" points="638.650000,468.000000 622.650000,474.000000 622.650000,462.000000" fill="#2F5D8A" data-edge="image_to_coord"/>
+    <polygon id="svgid73" points="426.350000,516.000000 442.350000,510.000000 442.350000,522.000000" fill="#65717E" data-edge="coord_to_image"/>
+    <polygon id="svgid74" points="1121.350000,468.000000 1137.350000,462.000000 1137.350000,474.000000" fill="#65717E" data-edge="bridge_to_coord"/>
+    <polygon id="svgid75" points="1293.650000,516.000000 1277.650000,522.000000 1277.650000,510.000000" fill="#65717E" data-edge="coord_to_bridge"/>
+    <polygon id="svgid76" points="1425.000000,433.650000 1419.000000,417.650000 1431.000000,417.650000" fill="#65717E" data-edge="browser_to_bridge"/>
+    <polygon id="svgid77" points="1505.000000,228.300000 1511.000000,244.300000 1499.000000,244.300000" fill="#65717E" data-edge="bridge_to_browser"/>
+    <polygon id="svgid78" points="680.000000,738.650000 674.000000,722.650000 686.000000,722.650000" fill="#2F5D8A" data-edge="coord_to_pump"/>
+    <polygon id="svgid79" points="770.000000,556.350000 776.000000,572.350000 764.000000,572.350000" fill="#65717E" data-edge="pump_to_coord"/>
+    <polygon id="svgid80" points="1080.000000,738.650000 1074.000000,722.650000 1086.000000,722.650000" fill="#65717E" data-edge="coord_to_stage"/>
+    <polygon id="svgid81" points="990.000000,556.350000 996.000000,572.350000 984.000000,572.350000" fill="#65717E" data-edge="stage_to_coord"/>
+    <polygon id="svgid82" points="366.300000,795.000000 382.300000,789.000000 382.300000,801.000000" fill="#2F5D8A" data-edge="pump_to_device"/>
+    <polygon id="svgid83" points="1393.700000,795.000000 1377.700000,801.000000 1377.700000,789.000000" fill="#65717E" data-edge="stage_to_device"/>
+  </g>
+  <g id="svgid84" inkscape:groupmode="layer" inkscape:label="Editable labels">
+    <text id="svgid85" x="230" y="201.5" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" fill="#1F2933" data-category="node-label" data-owner="camera">Camera node</text>
+    <text id="svgid86" x="880.0" y="201.5" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" fill="#1F2933" data-category="node-label" data-owner="video">Video service</text>
+    <text id="svgid87" x="230" y="482" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" fill="#1F2933" data-category="node-label" data-owner="image">Endpoint detection</text>
+    <text id="svgid88" x="880.0" y="501.5" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" fill="#1F2933" data-category="node-label" data-owner="coord">Coordinator (FSM)</text>
+    <text id="svgid89" x="1465.0" y="501.5" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" fill="#1F2933" data-category="node-label" data-owner="bridge">Web bridge</text>
+    <text id="svgid90" x="630.0" y="806.5" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" fill="#1F2933" data-category="node-label" data-owner="pump_driver">Pump driver</text>
+    <text id="svgid91" x="1130.0" y="806.5" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" fill="#1F2933" data-category="node-label" data-owner="stage_driver">Stage driver</text>
+    <text id="svgid92" x="230" y="66.0" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="28" font-weight="normal" text-anchor="middle" fill="#1F2933" data-category="node-label" data-owner="usb">USB camera</text>
+    <text id="svgid93" x="1465.0" y="199.0" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="28" font-weight="normal" text-anchor="middle" fill="#1F2933" data-category="node-label" data-owner="browser">Browser</text>
+    <text id="svgid94" x="210" y="804" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="28" font-weight="normal" text-anchor="middle" fill="#1F2933" data-category="node-label" data-owner="pump">Miniature liquid pump</text>
+    <text id="svgid95" x="1550" y="804" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="28" font-weight="normal" text-anchor="middle" fill="#1F2933" data-category="node-label" data-owner="stage">Linear stage</text>
+    <text id="svgid96" x="555" y="174" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#1F2933" data-category="edge-label" data-edge="camera_to_video">Preview</text>
+    <text id="svgid97" x="1192.5" y="174" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#1F2933" data-category="edge-label" data-edge="video_to_browser">Video</text>
+    <text id="svgid98" x="206" y="345" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="end" fill="#1F2933" data-category="edge-label" data-edge="camera_to_image">Image data</text>
+    <text id="svgid99" x="532.5" y="419" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="25" font-weight="normal" text-anchor="middle" fill="#1F2933" data-category="edge-label" data-edge="image_to_coord"><tspan x="532.5" y="419">Observations /</tspan><tspan x="532.5" y="451">endpoint event</tspan></text>
+    <text id="svgid102" x="532.5" y="550" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#1F2933" data-category="edge-label" data-edge="coord_to_image">State</text>
+    <text id="svgid103" x="1207.5" y="452" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#1F2933" data-category="edge-label" data-edge="bridge_to_coord">Commands</text>
+    <text id="svgid104" x="1207.5" y="550" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#1F2933" data-category="edge-label" data-edge="coord_to_bridge">State</text>
+    <text id="svgid105" x="1401" y="336" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="end" fill="#1F2933" data-category="edge-label" data-edge="browser_to_bridge">Commands</text>
+    <text id="svgid106" x="1529" y="336" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="start" fill="#1F2933" data-category="edge-label" data-edge="bridge_to_browser">State</text>
+    <text id="svgid107" x="656" y="647" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="end" fill="#1F2933" data-category="edge-label" data-edge="coord_to_pump">Commands</text>
+    <text id="svgid108" x="725" y="659" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#1F2933" data-category="edge-label" data-edge="pump_to_coord"><tspan x="725" y="659">Driver</tspan><tspan x="725" y="690">status</tspan></text>
+    <text id="svgid111" x="1104" y="647" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="start" fill="#1F2933" data-category="edge-label" data-edge="coord_to_stage">Commands</text>
+    <text id="svgid112" x="1035" y="685" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#1F2933" data-category="edge-label" data-edge="stage_to_coord">State</text>
+  <text id="svgid113" x="230" y="517" font-family="Arial, Arimo, Liberation Sans, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" fill="#1F2933" data-category="node-label" data-owner="image">Fixed ROI</text></g>
+  <metadata>{"version": "side-hardware-layout", "selected_scope": "Seven software nodes; four external objects; topic-level details omitted. No software changed.", "width_mm": 177.8, "height_mm": 89.92183908045978, "viewbox": [0, 0, 1740, 880], "nodes": {"camera": {"label": "Camera node", "canonical": "camera_node", "kind": "node", "x": 65, "y": 140, "w": 330, "h": 100, "fill": "F4F6F8", "sw": 2.7, "radius": 6, "stroke": "65717E"}, "video": {"label": "Video service", "canonical": "web_video_server", "kind": "node", "x": 715, "y": 140, "w": 330, "h": 100, "fill": "F4F6F8", "sw": 2.7, "radius": 6, "stroke": "65717E"}, "image": {"label": "Endpoint detection", "canonical": "image_processor", "kind": "node", "x": 40, "y": 440, "w": 380, "h": 100, "fill": "F4F6F8", "sw": 2.7, "radius": 6, "secondary_label": "Fixed ROI", "stroke": "65717E"}, "coord": {"label": "Coordinator (FSM)", "canonical": "coordinator", "kind": "node", "x": 645, "y": 430, "w": 470, "h": 120, "fill": "E2EDF8", "sw": 2.7, "radius": 6, "stroke": "2F5D8A"}, "bridge": {"label": "Web bridge", "canonical": "rosbridge_websocket", "kind": "node", "x": 1300, "y": 440, "w": 330, "h": 100, "fill": "F4F6F8", "sw": 2.7, "radius": 6, "stroke": "65717E"}, "pump_driver": {"label": "Pump driver", "canonical": "pump_driver", "kind": "node", "x": 460, "y": 745, "w": 340, "h": 100, "fill": "F4F6F8", "sw": 2.7, "radius": 6, "stroke": "65717E"}, "stage_driver": {"label": "Stage driver", "canonical": "conveyor_driver", "kind": "node", "x": 960, "y": 745, "w": 340, "h": 100, "fill": "F4F6F8", "sw": 2.7, "radius": 6, "stroke": "65717E"}, "usb": {"label": "USB camera", "canonical": "USB camera", "kind": "external", "x": 110, "y": 25, "w": 240, "h": 64, "fill": "FFFFFF", "sw": 2.6, "radius": 6, "stroke": "65717E"}, "browser": {"label": "Browser", "canonical": "Browser", "kind": "external", "x": 1340, "y": 158, "w": 250, "h": 64, "fill": "FFFFFF", "sw": 2.6, "radius": 6, "stroke": "65717E"}, "pump": {"label": "Miniature liquid pump", "canonical": "Peristaltic pump", "kind": "external", "x": 60, "y": 763, "w": 300, "h": 64, "fill": "FFFFFF", "sw": 2.6, "radius": 6, "stroke": "65717E"}, "stage": {"label": "Linear stage", "canonical": "Linear stage", "kind": "external", "x": 1400, "y": 763, "w": 300, "h": 64, "fill": "FFFFFF", "sw": 2.6, "radius": 6, "stroke": "65717E"}}, "edges": [{"id": "usb_to_camera", "source": "usb", "target": "camera", "kind": "data", "external": true, "port_start": [230.0, 89.0], "port_end": [230.0, 140.0], "shaft_start": [230.0, 90.3], "shaft_end": [230.0, 119.25], "tip": [230.0, 133.65], "arrow": [[230.0, 133.65], [224.0, 117.65], [236.0, 117.65]], "label": null, "label_pos": null, "straight": true, "color": "#65717E"}, {"id": "camera_to_video", "source": "camera", "target": "video", "kind": "data", "external": false, "port_start": [395.0, 190.0], "port_end": [715.0, 190.0], "shaft_start": [396.35, 190.0], "shaft_end": [694.25, 190.0], "tip": [708.65, 190.0], "arrow": [[708.65, 190.0], [692.65, 196.0], [692.65, 184.0]], "label": "Preview", "label_pos": [555.0, 174], "straight": true, "color": "#65717E"}, {"id": "video_to_browser", "source": "video", "target": "browser", "kind": "data", "external": true, "port_start": [1045.0, 190.0], "port_end": [1340.0, 190.0], "shaft_start": [1046.35, 190.0], "shaft_end": [1319.3, 190.0], "tip": [1333.7, 190.0], "arrow": [[1333.7, 190.0], [1317.7, 196.0], [1317.7, 184.0]], "label": "Video", "label_pos": [1192.5, 174], "straight": true, "color": "#65717E"}, {"id": "camera_to_image", "source": "camera", "target": "image", "kind": "data", "external": false, "port_start": [230.0, 240.0], "port_end": [230.0, 440.0], "shaft_start": [230.0, 241.35], "shaft_end": [230.0, 419.25], "tip": [230.0, 433.65], "arrow": [[230.0, 433.65], [224.0, 417.65], [236.0, 417.65]], "label": "Image data", "label_pos": [206, 345], "straight": true, "color": "#2F5D8A"}, {"id": "image_to_coord", "source": "image", "target": "coord", "kind": "data", "external": false, "port_start": [420.0, 468.0], "port_end": [645.0, 468.0], "shaft_start": [421.35, 468.0], "shaft_end": [624.25, 468.0], "tip": [638.65, 468.0], "arrow": [[638.65, 468.0], [622.65, 474.0], [622.65, 462.0]], "label": "Observations / endpoint event", "label_pos": [532.5, 419], "straight": true, "color": "#2F5D8A", "label_lines": ["Observations /", "endpoint event"], "label_size": 25}, {"id": "coord_to_image", "source": "coord", "target": "image", "kind": "state", "external": false, "port_start": [645.0, 516.0], "port_end": [420.0, 516.0], "shaft_start": [643.65, 516.0], "shaft_end": [440.75, 516.0], "tip": [426.35, 516.0], "arrow": [[426.35, 516.0], [442.35, 510.0], [442.35, 522.0]], "label": "State", "label_pos": [532.5, 550], "straight": true, "color": "#65717E"}, {"id": "bridge_to_coord", "source": "bridge", "target": "coord", "kind": "command", "external": false, "port_start": [1300.0, 468.0], "port_end": [1115.0, 468.0], "shaft_start": [1298.65, 468.0], "shaft_end": [1135.75, 468.0], "tip": [1121.35, 468.0], "arrow": [[1121.35, 468.0], [1137.35, 462.0], [1137.35, 474.0]], "label": "Commands", "label_pos": [1207.5, 452], "straight": true, "color": "#65717E"}, {"id": "coord_to_bridge", "source": "coord", "target": "bridge", "kind": "state", "external": false, "port_start": [1115.0, 516.0], "port_end": [1300.0, 516.0], "shaft_start": [1116.35, 516.0], "shaft_end": [1279.25, 516.0], "tip": [1293.65, 516.0], "arrow": [[1293.65, 516.0], [1277.65, 522.0], [1277.65, 510.0]], "label": "State", "label_pos": [1207.5, 550], "straight": true, "color": "#65717E"}, {"id": "browser_to_bridge", "source": "browser", "target": "bridge", "kind": "command", "external": true, "port_start": [1425.0, 222.0], "port_end": [1425.0, 440.0], "shaft_start": [1425.0, 223.3], "shaft_end": [1425.0, 419.25], "tip": [1425.0, 433.65], "arrow": [[1425.0, 433.65], [1419.0, 417.65], [1431.0, 417.65]], "label": "Commands", "label_pos": [1401, 336], "straight": true, "color": "#65717E"}, {"id": "bridge_to_browser", "source": "bridge", "target": "browser", "kind": "state", "external": true, "port_start": [1505.0, 440.0], "port_end": [1505.0, 222.0], "shaft_start": [1505.0, 438.65], "shaft_end": [1505.0, 242.70000000000002], "tip": [1505.0, 228.3], "arrow": [[1505.0, 228.3], [1511.0, 244.3], [1499.0, 244.3]], "label": "State", "label_pos": [1529, 336], "straight": true, "color": "#65717E"}, {"id": "coord_to_pump", "source": "coord", "target": "pump_driver", "kind": "command", "external": false, "port_start": [680.0, 550.0], "port_end": [680.0, 745.0], "shaft_start": [680.0, 551.35], "shaft_end": [680.0, 724.25], "tip": [680.0, 738.65], "arrow": [[680.0, 738.65], [674.0, 722.65], [686.0, 722.65]], "label": "Commands", "label_pos": [656, 647], "straight": true, "color": "#2F5D8A"}, {"id": "pump_to_coord", "source": "pump_driver", "target": "coord", "kind": "state", "external": false, "port_start": [770.0, 745.0], "port_end": [770.0, 550.0], "shaft_start": [770.0, 743.65], "shaft_end": [770.0, 570.75], "tip": [770.0, 556.35], "arrow": [[770.0, 556.35], [776.0, 572.35], [764.0, 572.35]], "label": "Driver status", "label_pos": [725, 659], "straight": true, "color": "#65717E", "label_lines": ["Driver", "status"], "label_size": 26}, {"id": "coord_to_stage", "source": "coord", "target": "stage_driver", "kind": "command", "external": false, "port_start": [1080.0, 550.0], "port_end": [1080.0, 745.0], "shaft_start": [1080.0, 551.35], "shaft_end": [1080.0, 724.25], "tip": [1080.0, 738.65], "arrow": [[1080.0, 738.65], [1074.0, 722.65], [1086.0, 722.65]], "label": "Commands", "label_pos": [1104, 647], "straight": true, "color": "#65717E"}, {"id": "stage_to_coord", "source": "stage_driver", "target": "coord", "kind": "state", "external": false, "port_start": [990.0, 745.0], "port_end": [990.0, 550.0], "shaft_start": [990.0, 743.65], "shaft_end": [990.0, 570.75], "tip": [990.0, 556.35], "arrow": [[990.0, 556.35], [996.0, 572.35], [984.0, 572.35]], "label": "State", "label_pos": [1035, 685], "straight": true, "color": "#65717E"}, {"id": "pump_to_device", "source": "pump_driver", "target": "pump", "kind": "command", "external": true, "port_start": [460, 795], "port_end": [360, 795], "shaft_start": [458.65, 795], "shaft_end": [380.7, 795], "tip": [366.3, 795], "arrow": [[366.3, 795], [382.3, 789], [382.3, 801]], "label": null, "label_pos": null, "straight": true, "color": "#2F5D8A"}, {"id": "stage_to_device", "source": "stage_driver", "target": "stage", "kind": "command", "external": true, "port_start": [1300, 795], "port_end": [1400, 795], "shaft_start": [1301.35, 795], "shaft_end": [1379.3, 795], "tip": [1393.7, 795], "arrow": [[1393.7, 795], [1377.7, 801], [1377.7, 789]], "label": null, "label_pos": null, "straight": true, "color": "#65717E"}], "visible_panel": false, "visible_title": false, "arrows": "16 independent vector arrowheads; single horizontal or vertical segment per flow; no folded or curved connectors", "label_policy": "Concise functional names; Fixed ROI and FSM identify method/decision roles; software status boundaries in the separate caption.", "legend": {"visible": false, "explanation": "See the separate manuscript captions"}, "modifications": ["Moved the pump external object to the left of Pump driver; moved Linear stage to the right of Stage driver.", "Both external boxes are 300 x 64 units, centered on driver y=795, with a 100-unit port-to-port horizontal gap.", "Retained command direction from each driver to its device and converted only those two external connections to horizontal dashed arrows.", "Changed the visible pump label from Peristaltic pump to the user wording Miniature liquid pump, without changing the canonical device identity.", "Preserved all seven software nodes, the other two external objects, the remaining fourteen connections, all existing font sizes and the blue-gray palette.", "Trimmed the freed bottom margin; unchanged 177.8 mm width. No B artifact was modified."], "base_svg_sha256": "6fce62fa2e3ee1abcf7bf2b4399856e5245bd24098d5f0e2b5c96d40a01b15d6", "palette": {"background": "#FFFFFF", "ordinary_nodes": "#F4F6F8", "coordinator": "#E2EDF8", "emphasis": "#2F5D8A", "supporting": "#65717E", "text": "#1F2933"}, "highlighted_connections": ["camera_to_image", "coord_to_pump", "image_to_coord", "pump_to_device"]}</metadata>
+</svg>

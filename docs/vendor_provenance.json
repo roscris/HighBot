@@ -1,0 +1,9 @@
+{
+  "origin": "Embedded assets extracted from the archived HighBot index.html",
+  "source_sha256": "5f3d9d40ac9f62ae760c90413a672476a0f826399ae6e4b74936bf9ea9690347",
+  "roslib_version": "1.4.1",
+  "files": {
+    "fonts.css": "407d5ececd8db0b1378edf5016393c7fbe35ad3b0963ace656fd9d19e56b5ec9",
+    "roslib-1.4.1.min.js": "385229d327c58b7b5d99554259cb35861fde2d9383eab52129b3837fc703d802"
+  }
+}

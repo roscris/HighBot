@@ -1,0 +1,29 @@
+# Reproducible dependencies and generated outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+node_modules/
+.cache/
+dist/
+build/
+install/
+log/
+results/
+test-results/
+playwright-report/
+data/raw/
+data/downloads/
+# Raw images and videos are supplied as Release assets.
+*.mp4
+*.avi
+HighBot_raw_images.zip
+# Local machine configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+~$*

@@ -1,0 +1,23 @@
+{
+  "purpose": "preview_recording_with_receipt_timeline",
+  "read_only": true,
+  "timeline": "PC monotonic receipt time; not camera exposure or exact control latency",
+  "x_timestamp_clock_origin": "unverified",
+  "video_frame_rule": "30 fps, hold previous received image until next arrival",
+  "requested_seconds": 1860.0,
+  "error": null,
+  "started_at_unix": 1792566902.682374,
+  "width": 960,
+  "height": 540,
+  "encoder_exit_code": 0,
+  "input_frames": 10921,
+  "encoded_frames": 37312,
+  "fps": 30,
+  "stop_reason": "stop_file",
+  "expected_video_duration_s": 1243.7333333333333,
+  "capture_wall_elapsed_s": 1243.9529999999795,
+  "input_last_offset_s": 1243.7029999999795,
+  "max_input_gap_s": 1.172000000020489,
+  "finished_at_unix": 1792568146.6367266,
+  "video_sha256": "2f62440ca0ba453e504e15a5aa18d3f4ca48310c6151673614011eb7004eec9b"
+}

@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="177.8mm" height="170.57235772mm" viewBox="0 0 1230 1180" version="1.1" role="img" aria-labelledby="title description">
+  <defs id="highbot-gradient-definitions">
+    <linearGradient id="highbot-shared-panel-gradient" x1="0" y1="55" x2="0" y2="1055" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EAF7FD"/>
+      <stop offset="0.58" stop-color="#EDE3F9"/>
+      <stop offset="1" stop-color="#DDE6F4"/>
+      <stop offset="1" stop-color="#E9EEF8"/>
+    </linearGradient>
+  </defs>
+  <title id="svgid1">HighBot module-level electrical interconnection diagram</title>
+  <desc id="svgid2">Module-level wiring record based on user-confirmed connections, assembly photograph, supplier information, pump_driver.py and ivts_launch.py supplied on 2026-09-15. Raspberry Pi 4B: 5.1 V / 3.0 A official USB-C adapter. Pi USB powers an HW-131 power module on a 400-tie-point breadboard; the used rail is selected to nominal 5 V. Repeated +5V_Breadboard and GND_Breadboard labels identify the same breadboard supply and common ground nets. BCM17/27/22/10 connect to IN1/IN2/IN3/IN4 of the ULN2003 driver module. BCM23 connects to L9110S A-1A; A-1B connects to GND_Breadboard. RPi.GPIO software PWM is configured at 100 Hz. The two MOTOR A outputs connect only to the pump terminals. Pump: CJLP19-CA05D, rated 5 V DC according to the user-provided product label/photo. Connector positions are functional, not physical pin positions. USB lines represent complete cables, not individual conductors. Internal circuits, unverified pull-down resistors and level shifters are not added. Drawing appearance does not verify hardware safety, voltage compatibility, loaded voltage or supply current. Figure caption is supplied as a separate text file; no caption, footer, figure number, watermark or warning paragraph is embedded in the artwork. Seven pointed tags identify the two named breadboard nets. Each wire meets the pointed attachment vertex of its tag; tag orientation does not specify signal or current direction. The actual common-ground T junction retains its filled dot; no artificial junction dots are added to the tag tips. R5 changes: M1 and P1 have identical circle diameters, outline widths and internal-label typography; symbol size is not a physical scale. Dark-green lines represent the four stepper phase outputs and both pump drive outputs, not common ground. The single red stepper common wire remains unchanged. P1 local spacing and the lower page margin are increased to avoid overlap.</desc>
+  <metadata>{"revision": "EN_R7_PastelModules", "caption_location": "Caption_EN.txt (external; not drawn)", "source_svg": "HighBot_Electrical_EN_R6_PumpRated5V/HighBot_Electrical_EN_Editable.svg", "source_svg_sha256": "2db2263177e0ebb4a0680c9134969231fd95fa7874213ce91fe8d24c233659af", "source_code_sha256": {"pump_driver.py": "9e02355b5125bd1d79cb6065e111f0adb5f4db25c0dc186464a00204ef9c5593", "ivts_launch.py": "8d7a5c9ba22bdcbab1271c9bf9ccb37d2cb8e29e1bdc6842da3d499c2eadd7b3"}, "scope": "Appearance-only revision: set the fills of six existing module rectangles. No changes to text, geometry, electrical nets, wire paths, wire colors, terminal positions, outline strokes, page dimensions or load symbols. All captions remain external. No new hardware claims or tests.", "port_interpretation": "Tags identify named electrical nets, not new components, physical pin positions or current direction.", "load_symbol_radius_svg_units": 65, "output_wire_color": "#176b3a", "raster_image_elements": 0, "module_fill_palette": {"raspberry-pi-4b": "#EAF2F8", "usb-uvc-camera": "#EAF5F3", "uln2003-board": "#F8F1E7", "l9110s-board": "#F8F1E7", "official-psu": "#F1F3F5", "hw131-module": "#F1F3F5"}, "module_outline_color": "#151515", "background_boundary_load_and_net_port_fills": "white"}</metadata>
+  <g id="svgid4" inkscape:groupmode="layer" inkscape:label="Background">
+    <rect id="svgid5" x="0" y="0" width="1230" height="1180" fill="white" stroke="#151515" stroke-width="0"/>
+  </g>
+  <g id="svgid6" inkscape:groupmode="layer" inkscape:label="Functional boundaries">
+    <rect id="svgid7" x="650" y="550" width="300" height="210" fill="white" stroke="#151515" stroke-width="1.8"/>
+  </g>
+  <g id="svgid8" inkscape:groupmode="layer" inkscape:label="Wires and nets">
+    <polyline id="svgid9" points="215.0000,195.0000 215.0000,300.0000" fill="none" stroke="#151515" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid10" points="355.0000,410.0000 405.0000,410.0000 405.0000,125.0000 650.0000,125.0000" fill="none" stroke="#151515" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid11" points="355.0000,460.0000 435.0000,460.0000 435.0000,330.0000 650.0000,330.0000" fill="none" stroke="#8a6d00" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid12" points="355.0000,500.0000 475.0000,500.0000 475.0000,370.0000 650.0000,370.0000" fill="none" stroke="#8a6d00" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid13" points="355.0000,540.0000 515.0000,540.0000 515.0000,410.0000 650.0000,410.0000" fill="none" stroke="#8a6d00" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid14" points="355.0000,580.0000 555.0000,580.0000 555.0000,450.0000 650.0000,450.0000" fill="none" stroke="#8a6d00" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid15" points="355.0000,665.0000 675.0000,665.0000" fill="none" stroke="#151515" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid16" points="355.0000,735.0000 985.0000,735.0000" fill="none" stroke="#524ed0" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid17" points="355.0000,800.0000 520.0000,800.0000 520.0000,925.0000 650.0000,925.0000" fill="none" stroke="#8a6d00" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid18" points="950.0000,270.0000 985.0000,270.0000" fill="none" stroke="#df3329" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid19" points="950.0000,305.0000 985.0000,305.0000" fill="none" stroke="#524ed0" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid20" points="925.0000,638.0000 985.0000,638.0000" fill="none" stroke="#df3329" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid21" points="889.0000,710.0000 889.0000,735.0000" fill="none" stroke="#524ed0" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid22" points="950.0000,865.0000 985.0000,865.0000" fill="none" stroke="#df3329" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid23" points="950.0000,905.0000 985.0000,905.0000" fill="none" stroke="#524ed0" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid24" points="620.0000,985.0000 650.0000,985.0000" fill="none" stroke="#524ed0" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid25" points="950.0000,340.0000 1120.0000,340.0000 1120.0000,355.0000" fill="none" stroke="#df3329" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid26" points="950.0000,375.0000 1073.0958,375.0000" fill="none" stroke="#176b3a" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid27" points="950.0000,400.0000 1058.1534,400.0000" fill="none" stroke="#176b3a" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid28" points="950.0000,425.0000 1055.1926,425.0000" fill="none" stroke="#176b3a" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid29" points="950.0000,450.0000 1062.3372,450.0000" fill="none" stroke="#176b3a" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid30" points="950.0000,950.0000 1120.0000,950.0000" fill="none" stroke="#176b3a" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <polyline id="svgid31" points="950.0000,995.0000 1005.0000,995.0000 1005.0000,1095.0000 1120.0000,1095.0000 1120.0000,1080.0000" fill="none" stroke="#176b3a" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </g>
+  <g id="svgid32" inkscape:groupmode="layer" inkscape:label="Modules and loads">
+    <rect id="svgid33" x="75" y="55" width="280" height="140" fill="url(#highbot-shared-panel-gradient)" stroke="#151515" stroke-width="2"/>
+    <rect id="svgid34" x="75" y="300" width="280" height="755" fill="url(#highbot-shared-panel-gradient)" stroke="#151515" stroke-width="2"/>
+    <rect id="svgid35" x="650" y="55" width="300" height="140" fill="url(#highbot-shared-panel-gradient)" stroke="#151515" stroke-width="2"/>
+    <rect id="svgid36" x="650" y="230" width="300" height="260" fill="url(#highbot-shared-panel-gradient)" stroke="#151515" stroke-width="2"/>
+    <rect id="svgid37" x="675" y="595" width="250" height="115" fill="url(#highbot-shared-panel-gradient)" stroke="#151515" stroke-width="2"/>
+    <rect id="svgid38" x="650" y="825" width="300" height="230" fill="url(#highbot-shared-panel-gradient)" stroke="#151515" stroke-width="2"/>
+    <circle id="svgid39" cx="1120" cy="420" r="65" fill="white" stroke="#151515" stroke-width="2"/>
+    <circle id="svgid40" cx="1120" cy="1015" r="65" fill="white" stroke="#151515" stroke-width="2"/>
+    <path id="svgid41" d="M 940 950 H 932 V 995 H 940" fill="none" stroke="#151515" stroke-width="1.5"/>
+  </g>
+  <g id="svgid42" inkscape:groupmode="layer" inkscape:label="Terminals and junctions">
+    <circle id="svgid43" cx="215" cy="195" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid44" cx="215" cy="300" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid45" cx="355" cy="410" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid46" cx="650" cy="125" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid47" cx="355" cy="665" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid48" cx="675" cy="665" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid49" cx="355" cy="735" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid50" cx="355" cy="800" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid51" cx="650" cy="925" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid52" cx="650" cy="985" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid53" cx="950" cy="270" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid54" cx="950" cy="305" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid55" cx="950" cy="340" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid56" cx="1120" cy="355" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid57" cx="925" cy="638" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid58" cx="889" cy="710" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid59" cx="950" cy="865" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid60" cx="950" cy="905" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid61" cx="950" cy="950" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid62" cx="950" cy="995" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid63" cx="1120" cy="950" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid64" cx="1120" cy="1080" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid65" cx="355" cy="460" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid66" cx="650" cy="330" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid67" cx="355" cy="500" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid68" cx="650" cy="370" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid69" cx="355" cy="540" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid70" cx="650" cy="410" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid71" cx="355" cy="580" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid72" cx="650" cy="450" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid73" cx="950" cy="375" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid74" cx="1073.0958424017656" cy="375" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid75" cx="950" cy="400" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid76" cx="1058.1534156157352" cy="400" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid77" cx="950" cy="425" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid78" cx="1055.1925930159214" cy="425" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid79" cx="950" cy="450" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid80" cx="1062.337187026646" cy="450" r="3.55" fill="white" stroke="#151515" stroke-width="1.5"/>
+    <circle id="svgid81" cx="889" cy="735" r="3.55" fill="#524ed0" stroke="none"/>
+  </g>
+  <g id="svgid82" inkscape:groupmode="layer" inkscape:label="Named breadboard net ports">
+    <g id="svgid83" data-net="+5V_Breadboard" data-connection="985,270" data-attached-wire="uln2003-positive">
+      <polygon id="svgid84" points="985,270 999,256 1184,256 1184,284 999,284" fill="white" stroke="#151515" stroke-width="1.8" stroke-linejoin="miter"/>
+      <text id="svgid85" x="1091.5" y="275.3" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">+5V_Breadboard</text>
+    </g>
+    <g id="svgid86" data-net="GND_Breadboard" data-connection="985,305" data-attached-wire="uln2003-ground">
+      <polygon id="svgid87" points="985,305 999,291 1184,291 1184,319 999,319" fill="white" stroke="#151515" stroke-width="1.8" stroke-linejoin="miter"/>
+      <text id="svgid88" x="1091.5" y="310.3" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">GND_Breadboard</text>
+    </g>
+    <g id="svgid89" data-net="+5V_Breadboard" data-connection="985,638" data-attached-wire="hw131-positive-to-breadboard-rail">
+      <polygon id="svgid90" points="985,638 999,624 1184,624 1184,652 999,652" fill="white" stroke="#151515" stroke-width="1.8" stroke-linejoin="miter"/>
+      <text id="svgid91" x="1091.5" y="643.3" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">+5V_Breadboard</text>
+    </g>
+    <g id="svgid92" data-net="GND_Breadboard" data-connection="985,735" data-attached-wire="pi-gnd-to-breadboard-rail">
+      <polygon id="svgid93" points="985,735 999,721 1184,721 1184,749 999,749" fill="white" stroke="#151515" stroke-width="1.8" stroke-linejoin="miter"/>
+      <text id="svgid94" x="1091.5" y="740.3" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">GND_Breadboard</text>
+    </g>
+    <g id="svgid95" data-net="+5V_Breadboard" data-connection="985,865" data-attached-wire="l9110s-vcc">
+      <polygon id="svgid96" points="985,865 999,851 1184,851 1184,879 999,879" fill="white" stroke="#151515" stroke-width="1.8" stroke-linejoin="miter"/>
+      <text id="svgid97" x="1091.5" y="870.3" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">+5V_Breadboard</text>
+    </g>
+    <g id="svgid98" data-net="GND_Breadboard" data-connection="985,905" data-attached-wire="l9110s-gnd">
+      <polygon id="svgid99" points="985,905 999,891 1184,891 1184,919 999,919" fill="white" stroke="#151515" stroke-width="1.8" stroke-linejoin="miter"/>
+      <text id="svgid100" x="1091.5" y="910.3" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">GND_Breadboard</text>
+    </g>
+    <g id="svgid101" data-net="GND_Breadboard" data-connection="620,985" data-attached-wire="a1b-ground">
+      <polygon id="svgid102" points="620,985 606,999 421,999 421,971 606,971" fill="white" stroke="#151515" stroke-width="1.8" stroke-linejoin="miter"/>
+      <text id="svgid103" x="513.5" y="990.3" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">GND_Breadboard</text>
+    </g>
+  </g>
+  <g id="svgid104" inkscape:groupmode="layer" inkscape:label="Labels">
+    <text id="svgid105" x="215" y="85" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">Official Raspberry Pi</text>
+    <text id="svgid106" x="215" y="111" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">Power supply</text>
+    <text id="svgid107" x="215" y="146" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="normal" text-anchor="middle">5.1 V / 3.0 A</text>
+    <text id="svgid108" x="215" y="178" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">USB-C</text>
+    <text id="svgid109" x="215" y="323" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">USB-C</text>
+    <text id="svgid110" x="215" y="359" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="normal" text-anchor="middle">Raspberry Pi 4B</text>
+    <text id="svgid111" x="337" y="417" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="end">USB</text>
+    <text id="svgid112" x="337" y="467" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="normal" text-anchor="end">BCM 17</text>
+    <text id="svgid113" x="337" y="507" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="normal" text-anchor="end">BCM 27</text>
+    <text id="svgid114" x="337" y="547" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="normal" text-anchor="end">BCM 22</text>
+    <text id="svgid115" x="337" y="587" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="normal" text-anchor="end">BCM 10</text>
+    <text id="svgid116" x="337" y="672" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="end">USB</text>
+    <text id="svgid117" x="474" y="650" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="middle">USB power</text>
+    <text id="svgid118" x="337" y="742" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="end">GND</text>
+    <text id="svgid119" x="337" y="807" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="normal" text-anchor="end">BCM 23</text>
+    <text id="svgid120" x="337" y="833" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="end">Software PWM, 100 Hz</text>
+    <text id="svgid121" x="800" y="97" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="normal" text-anchor="middle">USB UVC camera</text>
+    <text id="svgid122" x="666" y="132" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="start">USB</text>
+    <text id="svgid123" x="800" y="265" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="normal" text-anchor="middle">ULN2003</text>
+    <text id="svgid124" x="800" y="295" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">Driver module</text>
+    <text id="svgid125" x="666" y="337" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="start">IN1</text>
+    <text id="svgid126" x="666" y="377" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="start">IN2</text>
+    <text id="svgid127" x="666" y="417" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="start">IN3</text>
+    <text id="svgid128" x="666" y="457" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="start">IN4</text>
+    <text id="svgid129" x="934" y="276" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="end">DC(+)</text>
+    <text id="svgid130" x="934" y="311" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="end">GND</text>
+    <text id="svgid131" x="934" y="346" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="end">V+</text>
+    <text id="svgid132" x="934" y="381" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="end">OUT1</text>
+    <text id="svgid133" x="934" y="406" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="end">OUT2</text>
+    <text id="svgid134" x="934" y="431" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="end">OUT3</text>
+    <text id="svgid135" x="934" y="456" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="end">OUT4</text>
+    <text id="svgid136" x="1120" y="430" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="29" font-weight="normal" text-anchor="middle">M1</text>
+    <text id="svgid137" x="1120" y="522" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">28BYJ-48</text>
+    <text id="svgid138" x="1120" y="550" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="middle">Stepper motor</text>
+    <text id="svgid139" x="800" y="579" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">400-tie-point breadboard</text>
+    <text id="svgid140" x="800" y="626" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="25" font-weight="normal" text-anchor="middle">HW-131</text>
+    <text id="svgid141" x="800" y="653" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="middle">Power module</text>
+    <text id="svgid142" x="784" y="695" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Jumper: 5 V</text>
+    <text id="svgid143" x="691" y="672" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start">USB</text>
+    <text id="svgid144" x="908" y="644" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="end">5 V</text>
+    <text id="svgid145" x="889" y="699" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">GND</text>
+    <text id="svgid146" x="800" y="861" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="normal" text-anchor="middle">L9110S</text>
+    <text id="svgid147" x="800" y="892" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle">Driver module</text>
+    <text id="svgid148" x="666" y="932" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="start">A-1A</text>
+    <text id="svgid149" x="666" y="992" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="start">A-1B</text>
+    <text id="svgid150" x="934" y="871" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="end">VCC</text>
+    <text id="svgid151" x="934" y="911" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="end">GND</text>
+    <text id="svgid152" x="918" y="980" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="end">MOTOR A</text>
+    <text id="svgid153" x="1120" y="1025" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="29" font-weight="normal" text-anchor="middle">P1</text>
+    <text id="svgid154" x="1120" y="1117" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="middle">CJLP19-CA05D</text>
+    <text id="svgid155" x="1120" y="1145" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="middle">Pump (rated 5 V DC)</text>
+    <text id="svgid156" x="527.5" y="110" fill="#151515" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="middle">USB data and power</text>
+  </g>
+</svg>

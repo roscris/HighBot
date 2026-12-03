@@ -1,0 +1,38 @@
+{
+  "frames": 12648,
+  "events": 164,
+  "endpoint_count": 7,
+  "recheck_count": 7,
+  "supplement_rounds": 3,
+  "full_rule_exact_record_matches": 7,
+  "short_transients": 6,
+  "short_transient_lengths": [
+    1,
+    1,
+    2,
+    4,
+    1,
+    1
+  ],
+  "advance_s_range": [
+    1.033014907,
+    20.68991454
+  ],
+  "pump_total_s": 105.64624047279358,
+  "dispensed_total_uL": 363.89886670666624,
+  "mean_iodine_flow_ml_min": 0.20667022228796425,
+  "sample_sd_iodine_flow": 0.011547101663769245,
+  "inspection_branch_counts": {
+    "standard_absolute": 3,
+    "low_color_redose_after_baseline_lock": 3,
+    "high_background_baseline": 1
+  },
+  "source_hashes": {
+    "data/raw/capture/frames.jsonl": "8cb2b957e0a19046db61e9bd550d4432ae8920e177d0015ce8318b272230c7d1",
+    "data/raw/capture/events.jsonl": "b5c5bbb10a0e04c45a4bb94a92134109c8e1843934bddfa78b9946e35712ed28",
+    "data/raw/run/verification.json": "b04e14123f78fe00b1b19934e798c1464c76725659b75453cba4ec4374ed721b",
+    "software/ivts_core/ivts_core/image_processor.py": "406725827c646340d10aa2e8ea87bad1ce9db710c7802dacba706a93dcc2d1ae",
+    "data/lcms/method.json": "e14b5288bf24063a57c9f1058eac103395e871dc02270d98d09cfa2968603d76"
+  },
+  "scope": "Offline numerical verification and persistence-rule replay from archived logs; dispensed volumes computed from triplicate iodine volumetric flow calibrations."
+}

@@ -1,0 +1,7 @@
+# Preserve source bytes and release checksums across Windows/Linux Git clients.
+# Do not normalize archived line endings during add/checkout.
+* -text
+*.zip binary
+*.emf binary
+*.stl binary
+*.docx binary

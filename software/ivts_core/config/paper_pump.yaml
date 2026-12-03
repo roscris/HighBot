@@ -1,0 +1,9 @@
+# Recorded paper settings; new hardware requires its own electrical verification.
+/pump_driver:
+  ros__parameters:
+    pump_pin: 23
+    pwm_frequency_hz: 100
+    titration_duty_percent: 19.0
+    active_high: true
+    polarity_verified: false
+    hardware_bias_verified: false

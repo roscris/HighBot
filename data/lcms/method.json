@@ -1,0 +1,36 @@
+{
+  "project": "HighBot",
+  "instrument": "SCIEX ExionLC 30A UPLC coupled to X500R QTOF MS (ESI+, +5500 V)",
+  "column": "Waters ACQUITY Premier HSS T3 (2.1 x 100 mm, 1.8 um)",
+  "sample1_lc_method": "Identical to Samples 2-6: Waters ACQUITY Premier HSS T3 column, 0.3 mL/min, 15 min elution gradient (Table S2).",
+  "pre_lcms_workup": "Direct injection upon completion of automated visual recheck without chemical quenching, dilution, or filtration.",
+  "temperature_C": 20,
+  "bottle_sample_mapping": {
+    "1": {
+      "sample": "Sample 1",
+      "source_id": "K24HD/HT-1"
+    },
+    "2": {
+      "sample": "Sample 2",
+      "source_id": "K4HD"
+    },
+    "3": {
+      "sample": "Sample 3",
+      "source_id": "K5HD"
+    },
+    "4": {
+      "sample": "Sample 4",
+      "source_id": "K6HD"
+    }
+  },
+  "additional_validation_samples": {
+    "Sample 5": {
+      "source_id": "K17HD",
+      "note": "Processed outside the continuous four-vial run"
+    },
+    "Sample 6": {
+      "source_id": "K23HD",
+      "note": "Processed outside the continuous four-vial run"
+    }
+  }
+}

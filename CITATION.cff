@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use HighBot in your research, please cite the accompanying article and software repository."
+title: "HighBot: a vision-guided automated platform for peptide disulfide cyclization"
+type: software
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/roscris/HighBot"
+authors:
+  - given-names: Jianbo
+    family-names: Sun
+    email: p2522943@mpu.edu.mo
+    affiliation: "Faculty of Applied Sciences, Macao Polytechnic University"
+  - given-names: Wentong
+    family-names: Wang
+    email: wintown131@163.com
+    affiliation: "Shenzhen Highslab Therapeutics, Inc."
+  - given-names: Chengyun
+    family-names: Zhang
+    email: zhangchengyun0201@foxmail.com
+    affiliation: "Faculty of Applied Sciences, Macao Polytechnic University"
+  - given-names: Kangnan
+    family-names: Cao
+    email: p2523660@mpu.edu.mo
+    affiliation: "Faculty of Applied Sciences, Macao Polytechnic University"
+  - given-names: Jinlin
+    family-names: Wang
+    email: p2600182@mpu.edu.mo
+    affiliation: "Faculty of Applied Sciences, Macao Polytechnic University"
+  - given-names: Jisong
+    family-names: Mo
+    email: p2512100@mpu.edu.mo
+    affiliation: "Faculty of Applied Sciences, Macao Polytechnic University"
+  - given-names: Manjun
+    family-names: Zhang
+    email: p2600195@mpu.edu.mo
+    affiliation: "Faculty of Applied Sciences, Macao Polytechnic University"
+  - given-names: Yaling
+    family-names: Wu
+    email: p2423832@mpu.edu.mo
+    affiliation: "Faculty of Applied Sciences, Macao Polytechnic University"
+  - given-names: Hongliang
+    family-names: Duan
+    email: hduan@mpu.edu.mo
+    affiliation: "Faculty of Applied Sciences, Macao Polytechnic University"

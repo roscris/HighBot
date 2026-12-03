@@ -1,0 +1,4 @@
+﻿trial,initial_ml,final_ml,delivered_ml,duration_s,rate_ml_per_min,after_stop_dripping,source_observation
+003,3.0,5.0,2.0,599.993,0.20000233336055587,No residual dripping after pump stop (visual check),flow_continuous_003_observation.json
+004,5,7,2.0,599.986,0.2000046667755581,No residual dripping after pump stop (visual check),flow_continuous_004_observation.json
+005,7,9.2,2.2,599.99,0.2200036667277788,No residual dripping after pump stop (visual check),flow_continuous_005_observation.json

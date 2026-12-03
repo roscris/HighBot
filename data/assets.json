@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "name": "HighBot_logs.zip",
+      "location": "repository:data/HighBot_logs.zip",
+      "bytes": 5588886,
+      "sha256": "2b251082954f37331995e4d1e7baf73625cc60cd6801784ff64b44e7893c9ae8"
+    },
+    {
+      "name": "HighBot_raw_images.zip",
+      "location": "release",
+      "bytes": 184597974,
+      "sha256": "32512dc1c4c349bd7595013ea1259e97a940cc5d4adb5fa7f7b1780d251dbb21"
+    },
+    {
+      "name": "iodine_full_001.mp4",
+      "location": "release",
+      "bytes": 162176177,
+      "sha256": "2f62440ca0ba453e504e15a5aa18d3f4ca48310c6151673614011eb7004eec9b"
+    },
+    {
+      "name": "iodine_full_001_ROI.mp4",
+      "location": "release",
+      "bytes": 54263324,
+      "sha256": "75bd09771d6e47daaa48edaa56188f4eed60bf26206ff01992d98c64f4138b56"
+    }
+  ]
+}
